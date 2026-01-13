@@ -1,14 +1,34 @@
-# Repositoria de trabajos prácticos SSL - K2002
+# Sintaxis y Semántica de los Lenguajes
 
-## Integrantes del grupo 3
+Repositorio con trabajos prácticos desarrollados en equipo para la materia
+**Sintaxis y Semántica de los Lenguajes**  
+Carrera: Ingeniería en Sistemas de Información – UTN.
 
+---
 
-| Integrante  | Legajo |
-| ------------- | ------------- |
-| Cosenza, Lucía  | 202.535-0  |
-| Sagrada, Tomas  |214.097-4 |
-| Hernandez, Mateo | 213.783-5 |
-| Gallard, Lucas David  | 203.641-1  |
-| Devecchi Di Bella, Lucas Nahuel  | 213.650-8  |
-| Acción, Nicolás Matías| 208.855-1 |
-| Converso, Daniel Ivan| 203.521-2 |
+## 🧠 Contenidos
+
+Durante el desarrollo del proyecto se trabajaron conceptos fundamentales como:
+
+- Análisis léxico
+- Análisis sintáctico
+- Análisis semántico
+- Manejo de errores
+- Procesamiento de código fuente
+
+---
+
+## 🛠️ Tecnologías
+
+- Lenguaje C
+- Flex
+- Bison / Yacc
+- GCC
+
+---
+
+## 👥 Modalidad
+
+Trabajo académico realizado **en equipo** como parte de la cursada.  
+Este repositorio se conserva como **referencia de conocimientos adquiridos**
+y con fines de portfolio personal.
