@@ -1,0 +1,11 @@
+*.vscode
+*.txt
+*.c
+*.o
+!main.c
+!semantic.c
+!symbol.c
+*.h
+!semantic.h
+!symbol.h
+*.exe
